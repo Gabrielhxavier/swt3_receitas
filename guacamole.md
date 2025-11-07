@@ -2,8 +2,8 @@
 
 ## Ingredientes
 
-*Abacate
-*Limão
-*Sal
-*Pimenta malagueta - (a gosto)
+* Abacate
+* Limão
+* Sal
+* Pimenta malagueta - (a gosto)
 ### Instruções de Preparo
